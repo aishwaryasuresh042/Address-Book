@@ -1,40 +1,99 @@
-\# Address Book in C
+Address Book-Menu Driven System in C
+
+Overview
+
+A menu-driven Address Book Management System developed using C programming. The application allows users to add, search, edit, delete, and display contacts. It stores contact details in a CSV file so that saved information can be loaded whenever the program is executed again.
+
+Features
+
+Add Contact: Add a new contact with name, phone number, and email address.
+
+Search Contact: Search for contacts using name, phone number, or email address.
+
+Edit Contact: Update the name, phone number, or email address of an existing contact.
+
+Delete Contact: Remove a selected contact after confirmation.
+
+List Contacts: Display all available contacts in a structured format.
+
+Input Validation: Validate phone numbers and email addresses before saving.
+
+Duplicate Checking: Prevent duplicate phone numbers and email addresses.
+
+Data Persistence: Save contact details in a CSV file and load them when the application starts.
+
+Technologies Used
+
+Programming Language: C
+
+File Handling: Standard C file I/O
+
+Data Storage: CSV file
+
+Libraries: stdio.h, string.h, ctype.h
+
+Concepts Implemented
+
+Structures
+
+Arrays and strings
+
+Pointers
+
+Functions and modular programming
+
+String manipulation
+
+File handling (fopen, fscanf, fprintf, fclose)
+
+Input validation using conditional statements and loops
+
+Searching, updating, and deleting records
+
+Project Structure
+
+Address-Book/
+│
+├── main.c             # Menu navigation and program execution
+├── addressbook.c      # Contact operations and file handling
+├── addressbook.h      # Structure definitions and function declarations
+└──  README.md
 
 
+The database.csv file is created locally to store contact information and is not included in the source files.
 
-A menu-driven Address Book application built in C to store and manage contacts.
+Compilation
 
+Compile the source files using GCC:
 
+gcc main.c addressbook.c -o addressbook
 
-\* Features
+Execution
 
-\- Add new contacts (Name, Phone, Email)
+Run the application:
 
-\- Search, edit, and delete existing contacts
+./addressbook
 
-\- Display all saved contacts
+Data Storage
 
-\- Store contacts. 
+Contact details are stored in database.csv in the following format:
 
+Name,Phone,Email
 
+The application loads previously saved contacts when it starts and saves the updated contact details to the CSV file when the user exits.
 
-\* Project Files
+Input Validation
 
-\- "main.c": Menu navigation and user input flow
+Phone numbers must contain exactly 10 digits and start with a digit from 6 to 9.
 
-\- "addressbook.h": Structure definitions and function declarations
+Email addresses must start with an alphabet, contain @, and end with .com.
 
-\- "fun.c": Core logic for contact operations
+Duplicate phone numbers and email addresses are not accepted.
 
+Author
 
+Aishwarya Suresh
 
-\## How to Compile and Run
+Electronics and Communication Engineering
 
-```bash
-
-gcc \*.c
-
-./a.out
-
-```
 
