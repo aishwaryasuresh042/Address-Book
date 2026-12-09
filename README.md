@@ -1,12 +1,12 @@
-#Address Book-Menu Driven System in C
+# Address Book-Menu Driven System in C
 
-##Overview
+## Overview
 
 A menu-driven Address Book Management System developed using C programming. The application allows users to
 add, search, edit, delete, and display contacts. It stores contact details in a CSV file so that saved
 information can be loaded whenever the program is executed again.
 
-##Features
+## Features
 
  - Add Contact: Add a new contact with name, phone number, and email address.
  - Search Contact: Search for contacts using name, phone number, or email address.
@@ -17,14 +17,14 @@ information can be loaded whenever the program is executed again.
  - **Duplicate Checking:** Prevent duplicate phone numbers and email addresses.
  - Data Persistence: Save contact details in a CSV file and load them when the application starts.
 
-##Technologies Used
+## Technologies Used
 
  - Programming Language: C
  - File Handling: Standard C file I/O
  - Data Storage: CSV file
  - Libraries: stdio.h, string.h, ctype.h
 
-##Concepts Implemented
+## Concepts Implemented
 
  - Structures
  - Arrays and strings
@@ -35,7 +35,7 @@ information can be loaded whenever the program is executed again.
  - Input validation using conditional statements and loops
  - Searching, updating, and deleting records
 
-##Project Structure
+## Project Structure
 
  ```text
  Address-Book/
@@ -65,7 +65,7 @@ Compile the source files using GCC:
  ./addressbook
  ```
 
-##Data Storage
+## Data Storage
 
  Contact details are stored in `database.csv` in the following format:
 
@@ -75,13 +75,13 @@ Compile the source files using GCC:
 
 The application loads previously saved contacts when it starts and saves the updated contact details to the CSV file when the user exits.
 
-##Input Validation
+## Input Validation
 
  - Phone numbers must contain exactly 10 digits and start with a digit from 6 to 9.
  - Email addresses must start with an alphabet, contain `@`, and end with `.com`.
  - Duplicate phone numbers and email addresses are not accepted.
 
-##Author
+## Author
 
 **Aishwarya Suresh**
 
