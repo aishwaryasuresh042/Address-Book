@@ -8,14 +8,14 @@ information can be loaded whenever the program is executed again.
 
 ## Features
 
- - Add Contact: Add a new contact with name, phone number, and email address.
- - Search Contact: Search for contacts using name, phone number, or email address.
- - Edit Contact: Update the name, phone number, or email address of an existing contact.
- - Delete Contact: Remove a selected contact after confirmation.
- - List Contacts: Display all available contacts in a structured format.
- - Input Validation: Validate phone numbers and email addresses before saving.
+ - **Add Contact**: Add a new contact with name, phone number, and email address.
+ - **Search Contact**: Search for contacts using name, phone number, or email address.
+ - **Edit Contact**: Update the name, phone number, or email address of an existing contact.
+ - **Delete Contact**: Remove a selected contact after confirmation.
+ - **List Contacts**: Display all available contacts in a structured format.
+ - **Input Validation**: Validate phone numbers and email addresses before saving.
  - **Duplicate Checking:** Prevent duplicate phone numbers and email addresses.
- - Data Persistence: Save contact details in a CSV file and load them when the application starts.
+ - **Data Persistence**: Save contact details in a CSV file and load them when the application starts.
 
 ## Technologies Used
 
